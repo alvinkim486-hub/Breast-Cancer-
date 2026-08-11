@@ -1,0 +1,27 @@
+{
+  "Age": {
+    "min": 30,
+    "max": 69,
+    "median": 54
+  },
+  "Tumor Size": {
+    "min": 1,
+    "max": 140,
+    "median": 25
+  },
+  "Regional Node Examined": {
+    "min": 1,
+    "max": 61,
+    "median": 14
+  },
+  "Reginol Node Positive": {
+    "min": 1,
+    "max": 46,
+    "median": 2
+  },
+  "Survival Months": {
+    "min": 1,
+    "max": 107,
+    "median": 73
+  }
+}

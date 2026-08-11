@@ -1,0 +1,56 @@
+{
+  "Race": [
+    "Black",
+    "Other",
+    "White"
+  ],
+  "Marital Status": [
+    "Divorced",
+    "Married",
+    "Separated",
+    "Single ",
+    "Widowed"
+  ],
+  "T Stage": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "N Stage": [
+    "N1",
+    "N2",
+    "N3"
+  ],
+  "6th Stage": [
+    "IIA",
+    "IIB",
+    "IIIA",
+    "IIIB",
+    "IIIC"
+  ],
+  "differentiate": [
+    "Moderately differentiated",
+    "Poorly differentiated",
+    "Undifferentiated",
+    "Well differentiated"
+  ],
+  "Grade": [
+    " anaplastic; Grade IV",
+    "1",
+    "2",
+    "3"
+  ],
+  "A Stage": [
+    "Distant",
+    "Regional"
+  ],
+  "Estrogen Status": [
+    "Negative",
+    "Positive"
+  ],
+  "Progesterone Status": [
+    "Negative",
+    "Positive"
+  ]
+}
